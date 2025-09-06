@@ -1,6 +1,8 @@
 # Big Picture Items
 * Each club would control their information in the app
 * The app will periodically check the club website for updates
+* Develop the app using Flutter so it will be easy to create iOS and Android apps
+* Full support for large screen devices (tablets and Chromebooks)
 
 
 # Major Capabilities
