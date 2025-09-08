@@ -34,8 +34,9 @@
 
 # Future ideas
 * Wordpress plug-in
-  * create repeater list for site
-  * general a map
+  * Shortcodes
+    * Show a repeater list
+    * Show a repeater map
   * admin section to maintain the file
 * logging for nets
   * special mode for simplex nets
