@@ -14,10 +14,10 @@
 * List of nets (is this redundant with the calendar?)
 * URLs or Links to club resources (name/value pairs)
   * website
-  * portables
+  * portals (like reflectors or other dashboards)
   * social media
   * reference material (club handbook, etc.)
-* VoIP info (Echolink, IRLP, AllStar, Hams )ver IP, Amateur Wire)
+* VoIP info (Echolink, IRLP, AllStar, Hams Over IP, Amateur Wire)
 * Club Logo
 
 # Initial Thoughts
@@ -39,5 +39,7 @@
   * admin section to maintain the file
 * logging for nets
   * special mode for simplex nets
+* Chat app
+
 
 
